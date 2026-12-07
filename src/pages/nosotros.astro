@@ -1,0 +1,65 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Beneficio from "../components/Beneficio.astro";
+---
+
+<Layout title="Nosotros | Tienda Austro">
+  <section class="nosotros-hero">
+    <h1>Nosotros</h1>
+    <p>
+      En <strong>Tienda Austro</strong> impulsamos el trabajo de artesanos y productores locales del
+      austro ecuatoriano, acercando piezas auténticas y hechas a mano con identidad cultural.
+    </p>
+  </section>
+
+  <section class="beneficios-grid" aria-label="Beneficios de Tienda Austro">
+    <Beneficio
+      icono="🏺"
+      titulo="Artesanía local auténtica"
+      texto="Trabajamos directamente con talleres de Cuenca, Sígsig, Chordeleg y Gualaceo."
+    />
+    <Beneficio
+      icono="🤝"
+      titulo="Comercio justo y transparente"
+      texto="Cada compra apoya de forma directa a familias productoras sin intermediarios abusivos."
+    />
+    <Beneficio
+      icono="📦"
+      titulo="Empaque y envío cuidadoso"
+      texto="Preparamos cada pedido con protección adecuada para que llegue en perfecto estado."
+    />
+  </section>
+</Layout>
+
+<style>
+  .nosotros-hero {
+    max-width: 720px;
+    margin-bottom: 2rem;
+  }
+
+  .nosotros-hero h1 {
+    margin: 0 0 0.5rem;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a1412;
+  }
+
+  .nosotros-hero p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #5c5047;
+  }
+
+  .beneficios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 850px) {
+    .beneficios-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
